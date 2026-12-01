@@ -1,25 +1,25 @@
 {
- "gemaakt_utc": "2026-11-27T18:59:59.818Z",
- "data_einde_utc": "2026-11-27T18:00:00.000Z",
- "CUT": 1795802400000,
- "tools_commit": "5120d2a",
+ "gemaakt_utc": "2026-12-01T11:49:40.335Z",
+ "data_einde_utc": "2026-12-01T11:00:00.000Z",
+ "CUT": 1796122800000,
+ "tools_commit": "3164804",
  "pauze_uitbraak": {
   "totaal": 87,
   "naCutoff": 0
  },
  "stats": {
   "BTC": {
-   "kandidaatShorts": 133,
+   "kandidaatShorts": 134,
    "poortWaar": 64,
    "r2Intervallen": 11,
    "xs": 14,
-   "pf": 136,
+   "pf": 132,
    "tekens": {
     "G": 192,
     "R": 66,
     "X": 98,
-    "P": 1768,
-    "D": 24
+    "P": 1716,
+    "D": 27
    }
   },
   "ETH": {
@@ -27,12 +27,12 @@
    "poortWaar": 54,
    "r2Intervallen": 12,
    "xs": 21,
-   "pf": 150,
+   "pf": 134,
    "tekens": {
     "G": 162,
     "R": 72,
     "X": 147,
-    "P": 1950,
+    "P": 1742,
     "D": 27
    }
   },
@@ -41,12 +41,12 @@
    "poortWaar": 30,
    "r2Intervallen": 16,
    "xs": 31,
-   "pf": 149,
+   "pf": 125,
    "tekens": {
     "G": 90,
     "R": 96,
     "X": 217,
-    "P": 1937,
+    "P": 1625,
     "D": 21
    }
   },
@@ -55,26 +55,26 @@
    "poortWaar": 34,
    "r2Intervallen": 16,
    "xs": 3,
-   "pf": 127,
+   "pf": 107,
    "tekens": {
     "G": 102,
     "R": 96,
     "X": 21,
-    "P": 1651,
+    "P": 1391,
     "D": 0
    }
   },
   "ADA": {
-   "kandidaatShorts": 151,
+   "kandidaatShorts": 152,
    "poortWaar": 58,
    "r2Intervallen": 14,
    "xs": 2,
-   "pf": 129,
+   "pf": 105,
    "tekens": {
     "G": 174,
     "R": 84,
     "X": 14,
-    "P": 1677,
+    "P": 1365,
     "D": 0
    }
   },
@@ -83,12 +83,12 @@
    "poortWaar": 53,
    "r2Intervallen": 15,
    "xs": 4,
-   "pf": 130,
+   "pf": 103,
    "tekens": {
     "G": 159,
     "R": 90,
     "X": 28,
-    "P": 1690,
+    "P": 1339,
     "D": 0
    }
   },
@@ -97,12 +97,12 @@
    "poortWaar": 62,
    "r2Intervallen": 16,
    "xs": 12,
-   "pf": 131,
+   "pf": 117,
    "tekens": {
     "G": 186,
     "R": 96,
     "X": 84,
-    "P": 1703,
+    "P": 1521,
     "D": 0
    }
   }
