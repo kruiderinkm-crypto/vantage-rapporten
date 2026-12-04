@@ -1,7 +1,7 @@
 {
- "gemaakt_utc": "2026-12-03T05:36:36.605Z",
- "data_einde_utc": "2026-12-03T05:00:00.000Z",
- "CUT": 1796274000000,
+ "gemaakt_utc": "2026-12-04T05:36:46.320Z",
+ "data_einde_utc": "2026-12-04T05:00:00.000Z",
+ "CUT": 1796360400000,
  "tools_commit": "3164804",
  "pauze_uitbraak": {
   "totaal": 87,
@@ -9,7 +9,7 @@
  },
  "stats": {
   "BTC": {
-   "kandidaatShorts": 134,
+   "kandidaatShorts": 135,
    "poortWaar": 64,
    "r2Intervallen": 11,
    "xs": 14,
@@ -23,7 +23,7 @@
    }
   },
   "ETH": {
-   "kandidaatShorts": 146,
+   "kandidaatShorts": 147,
    "poortWaar": 54,
    "r2Intervallen": 12,
    "xs": 21,
@@ -37,7 +37,7 @@
    }
   },
   "SOL": {
-   "kandidaatShorts": 141,
+   "kandidaatShorts": 142,
    "poortWaar": 30,
    "r2Intervallen": 16,
    "xs": 31,
@@ -65,35 +65,35 @@
    }
   },
   "ADA": {
-   "kandidaatShorts": 153,
+   "kandidaatShorts": 155,
    "poortWaar": 58,
    "r2Intervallen": 14,
    "xs": 2,
-   "pf": 105,
+   "pf": 106,
    "tekens": {
     "G": 174,
     "R": 84,
     "X": 14,
-    "P": 1365,
+    "P": 1378,
     "D": 0
    }
   },
   "DOGE": {
-   "kandidaatShorts": 156,
+   "kandidaatShorts": 158,
    "poortWaar": 53,
    "r2Intervallen": 15,
    "xs": 4,
-   "pf": 103,
+   "pf": 105,
    "tekens": {
     "G": 159,
     "R": 90,
     "X": 28,
-    "P": 1339,
+    "P": 1365,
     "D": 0
    }
   },
   "LINK": {
-   "kandidaatShorts": 149,
+   "kandidaatShorts": 150,
    "poortWaar": 62,
    "r2Intervallen": 16,
    "xs": 12,
