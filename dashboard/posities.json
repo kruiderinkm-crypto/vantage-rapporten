@@ -1,1 +1,1 @@
-[{"coin": null, "richting": null, "instap": null, "stop": null, "doel": null, "bijgekocht": null, "sinds": null, "leeg": true}]
+[{"coin": "SOL", "richting": "short", "instap": 59.28, "stop": 62.24400000000001, "doel": 58.0944, "bijgekocht": false, "sinds": "2026-12-10 16:00", "leeg": false}, {"coin": "LINK", "richting": "short", "instap": 7.349, "stop": 7.716450000000001, "doel": 7.20202, "bijgekocht": false, "sinds": "2026-12-10 16:00", "leeg": false}]
