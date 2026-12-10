@@ -1,9 +1,9 @@
 {
-  "bijgewerkt_utc": "2026-12-10 04:02",
+  "bijgewerkt_utc": "2026-12-10 05:02",
   "modus": "papier",
   "ronde_ok": true,
   "fout": null,
-  "laatste_candle_utc": "2026-12-10 03:00",
+  "laatste_candle_utc": "2026-12-10 04:00",
   "pot": 10228.32,
   "pot_incl_open": 10228.32,
   "top": 10484.0,
@@ -19,7 +19,16 @@
     "XRP": "1/1",
     "LINK": "2/2"
   },
-  "posities": {},
+  "posities": {
+    "NEAR": {
+      "side": "short",
+      "entry": 2.786,
+      "stop": 2.9253,
+      "tp": 2.73028,
+      "added": null,
+      "sinds": "2026-12-10 04:00"
+    }
+  },
   "beurs_posities": null,
   "stops_op_beurs_ok": null,
   "instellingen": {
