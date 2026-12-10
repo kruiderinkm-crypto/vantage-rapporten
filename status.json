@@ -1,17 +1,17 @@
 {
-  "bijgewerkt_utc": "2026-12-10 22:02",
+  "bijgewerkt_utc": "2026-12-10 23:02",
   "modus": "papier",
   "ronde_ok": true,
   "fout": null,
-  "laatste_candle_utc": "2026-12-10 21:00",
-  "pot": 10404.31,
-  "pot_incl_open": 10404.31,
+  "laatste_candle_utc": "2026-12-10 22:00",
+  "pot": 10463.31,
+  "pot_incl_open": 10463.31,
   "top": 10484.0,
   "noodrem": false,
   "short_rem_coins": [],
   "short_laatste": {
     "ETH": "3/4",
-    "SOL": "4/5",
+    "SOL": "5/6",
     "ADA": "4/6",
     "BTC": "2/2",
     "DOGE": "2/4",
@@ -20,14 +20,6 @@
     "LINK": "3/3"
   },
   "posities": {
-    "SOL": {
-      "side": "short",
-      "entry": 59.28,
-      "stop": 62.24400000000001,
-      "tp": 58.0944,
-      "added": null,
-      "sinds": "2026-12-10 16:00"
-    },
     "DOGE": {
       "side": "short",
       "entry": 0.04751,
