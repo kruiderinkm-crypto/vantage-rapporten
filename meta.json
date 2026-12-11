@@ -1,7 +1,7 @@
 {
- "gemaakt_utc": "2026-12-10T05:37:09.064Z",
- "data_einde_utc": "2026-12-10T05:00:00.000Z",
- "CUT": 1796878800000,
+ "gemaakt_utc": "2026-12-11T05:36:45.412Z",
+ "data_einde_utc": "2026-12-11T05:00:00.000Z",
+ "CUT": 1796965200000,
  "tools_commit": "3164804",
  "pauze_uitbraak": {
   "totaal": 87,
@@ -37,7 +37,7 @@
    }
   },
   "SOL": {
-   "kandidaatShorts": 142,
+   "kandidaatShorts": 143,
    "poortWaar": 30,
    "r2Intervallen": 16,
    "xs": 31,
@@ -51,21 +51,21 @@
    }
   },
   "NEAR": {
-   "kandidaatShorts": 140,
-   "poortWaar": 34,
+   "kandidaatShorts": 142,
+   "poortWaar": 35,
    "r2Intervallen": 16,
    "xs": 3,
-   "pf": 108,
+   "pf": 109,
    "tekens": {
-    "G": 102,
+    "G": 105,
     "R": 96,
     "X": 21,
-    "P": 1404,
+    "P": 1417,
     "D": 0
    }
   },
   "ADA": {
-   "kandidaatShorts": 155,
+   "kandidaatShorts": 156,
    "poortWaar": 58,
    "r2Intervallen": 14,
    "xs": 2,
@@ -79,13 +79,13 @@
    }
   },
   "DOGE": {
-   "kandidaatShorts": 158,
-   "poortWaar": 53,
+   "kandidaatShorts": 159,
+   "poortWaar": 54,
    "r2Intervallen": 15,
    "xs": 4,
    "pf": 105,
    "tekens": {
-    "G": 159,
+    "G": 162,
     "R": 90,
     "X": 28,
     "P": 1365,
