@@ -1,9 +1,9 @@
 {
-  "bijgewerkt_utc": "2026-12-11 08:02",
+  "bijgewerkt_utc": "2026-12-11 09:02",
   "modus": "papier",
   "ronde_ok": true,
   "fout": null,
-  "laatste_candle_utc": "2026-12-11 07:00",
+  "laatste_candle_utc": "2026-12-11 08:00",
   "pot": 10463.31,
   "pot_incl_open": 10463.31,
   "top": 10484.0,
@@ -35,6 +35,14 @@
       "tp": 0.122647,
       "added": null,
       "sinds": "2026-12-11 00:00"
+    },
+    "BTC": {
+      "side": "short",
+      "entry": 46470.0,
+      "stop": 48793.5,
+      "tp": 45540.6,
+      "added": null,
+      "sinds": "2026-12-11 08:00"
     }
   },
   "beurs_posities": null,
