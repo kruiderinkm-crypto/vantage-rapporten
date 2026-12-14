@@ -1,1 +1,1 @@
-[{"versie":null,"tijd":null,"coin":null,"richting":null,"soort":null,"status":null,"gewenst_usd":null,"uitgevoerd_usd":null,"gemist_usd":null,"reden":null,"controle_ok":null,"leeg":true}]
+[{"versie":"r2-M","tijd":"2026-12-14 00:00","coin":"SOL","richting":"long","soort":"div1d","status":"verkleind","gewenst_usd":7993.46,"uitgevoerd_usd":0,"gemist_usd":1594.54,"reden":"portefeuilleruimte vol (1.25× equity)","controle_ok":false,"leeg":false}]
