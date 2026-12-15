@@ -1,7 +1,7 @@
 {
- "gemaakt_utc": "2026-12-14T05:37:20.599Z",
- "data_einde_utc": "2026-12-14T05:00:00.000Z",
- "CUT": 1797224400000,
+ "gemaakt_utc": "2026-12-15T05:37:14.425Z",
+ "data_einde_utc": "2026-12-15T05:00:00.000Z",
+ "CUT": 1797310800000,
  "tools_commit": "3164804",
  "pauze_uitbraak": {
   "totaal": 87,
@@ -23,16 +23,16 @@
    }
   },
   "ETH": {
-   "kandidaatShorts": 148,
+   "kandidaatShorts": 149,
    "poortWaar": 54,
    "r2Intervallen": 12,
    "xs": 21,
-   "pf": 134,
+   "pf": 135,
    "tekens": {
     "G": 162,
     "R": 72,
     "X": 147,
-    "P": 1742,
+    "P": 1755,
     "D": 27
    }
   },
