@@ -1,7 +1,7 @@
 {
- "gemaakt_utc": "2026-12-21T05:37:09.521Z",
- "data_einde_utc": "2026-12-21T05:00:00.000Z",
- "CUT": 1797829200000,
+ "gemaakt_utc": "2026-12-22T05:37:13.352Z",
+ "data_einde_utc": "2026-12-22T05:00:00.000Z",
+ "CUT": 1797915600000,
  "tools_commit": "3164804",
  "pauze_uitbraak": {
   "totaal": 87,
@@ -9,7 +9,7 @@
  },
  "stats": {
   "BTC": {
-   "kandidaatShorts": 136,
+   "kandidaatShorts": 137,
    "poortWaar": 65,
    "r2Intervallen": 11,
    "xs": 14,
@@ -51,7 +51,7 @@
    }
   },
   "NEAR": {
-   "kandidaatShorts": 142,
+   "kandidaatShorts": 143,
    "poortWaar": 35,
    "r2Intervallen": 17,
    "xs": 3,
