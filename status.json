@@ -1,11 +1,11 @@
 {
-  "bijgewerkt_utc": "2026-12-22 21:02",
+  "bijgewerkt_utc": "2026-12-22 22:02",
   "modus": "papier",
   "ronde_ok": true,
   "fout": null,
-  "laatste_candle_utc": "2026-12-22 20:00",
-  "pot": 10779.62,
-  "pot_incl_open": 10779.62,
+  "laatste_candle_utc": "2026-12-22 21:00",
+  "pot": 10612.04,
+  "pot_incl_open": 10612.04,
   "top": 10947.19,
   "noodrem": false,
   "short_rem_coins": [],
@@ -16,19 +16,10 @@
     "BTC": "3/4",
     "DOGE": "3/5",
     "NEAR": "5/5",
-    "XRP": "3/3",
+    "XRP": "3/4",
     "LINK": "3/3"
   },
-  "posities": {
-    "XRP": {
-      "side": "short",
-      "entry": 0.7477,
-      "stop": 0.785085,
-      "tp": 0.732746,
-      "added": null,
-      "sinds": "2026-12-22 08:00"
-    }
-  },
+  "posities": {},
   "beurs_posities": null,
   "stops_op_beurs_ok": null,
   "instellingen": {
