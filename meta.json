@@ -1,7 +1,7 @@
 {
- "gemaakt_utc": "2026-12-22T05:37:13.352Z",
- "data_einde_utc": "2026-12-22T05:00:00.000Z",
- "CUT": 1797915600000,
+ "gemaakt_utc": "2026-12-23T05:36:59.941Z",
+ "data_einde_utc": "2026-12-23T05:00:00.000Z",
+ "CUT": 1798002000000,
  "tools_commit": "3164804",
  "pauze_uitbraak": {
   "totaal": 87,
@@ -81,12 +81,12 @@
   "DOGE": {
    "kandidaatShorts": 159,
    "poortWaar": 54,
-   "r2Intervallen": 15,
+   "r2Intervallen": 16,
    "xs": 4,
    "pf": 105,
    "tekens": {
     "G": 162,
-    "R": 90,
+    "R": 96,
     "X": 28,
     "P": 1365,
     "D": 0
