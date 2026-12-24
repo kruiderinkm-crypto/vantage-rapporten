@@ -1,7 +1,7 @@
 {
- "gemaakt_utc": "2026-12-23T05:36:59.941Z",
- "data_einde_utc": "2026-12-23T05:00:00.000Z",
- "CUT": 1798002000000,
+ "gemaakt_utc": "2026-12-24T05:37:18.863Z",
+ "data_einde_utc": "2026-12-24T05:00:00.000Z",
+ "CUT": 1798088400000,
  "tools_commit": "3164804",
  "pauze_uitbraak": {
   "totaal": 87,
@@ -39,12 +39,12 @@
   "SOL": {
    "kandidaatShorts": 143,
    "poortWaar": 30,
-   "r2Intervallen": 16,
+   "r2Intervallen": 17,
    "xs": 31,
    "pf": 127,
    "tekens": {
     "G": 90,
-    "R": 96,
+    "R": 102,
     "X": 217,
     "P": 1651,
     "D": 27
