@@ -1,9 +1,9 @@
 {
-  "bijgewerkt_utc": "2026-12-29 20:02",
+  "bijgewerkt_utc": "2026-12-29 21:02",
   "modus": "papier",
   "ronde_ok": true,
   "fout": null,
-  "laatste_candle_utc": "2026-12-29 19:00",
+  "laatste_candle_utc": "2026-12-29 20:00",
   "pot": 10733.08,
   "pot_incl_open": 10733.08,
   "top": 10947.19,
@@ -35,6 +35,14 @@
       "tp": 0.738332,
       "added": null,
       "sinds": "2026-12-29 12:00"
+    },
+    "LINK": {
+      "side": "short",
+      "entry": 7.372,
+      "stop": 7.740600000000001,
+      "tp": 7.224559999999999,
+      "added": null,
+      "sinds": "2026-12-29 20:00"
     }
   },
   "beurs_posities": null,
