@@ -1,23 +1,23 @@
 {
-  "bijgewerkt_utc": "2027-01-02 15:02",
+  "bijgewerkt_utc": "2027-01-02 16:02",
   "modus": "papier",
   "ronde_ok": true,
   "fout": null,
-  "laatste_candle_utc": "2027-01-02 14:00",
-  "pot": 10935.43,
-  "pot_incl_open": 10935.43,
-  "top": 10947.19,
+  "laatste_candle_utc": "2027-01-02 15:00",
+  "pot": 11059.81,
+  "pot_incl_open": 11059.81,
+  "top": 11059.81,
   "noodrem": false,
   "short_rem_coins": [],
   "short_laatste": {
     "ETH": "5/6",
-    "SOL": "5/6",
+    "SOL": "6/7",
     "ADA": "7/9",
     "BTC": "3/4",
     "DOGE": "5/7",
     "NEAR": "6/6",
     "XRP": "5/6",
-    "LINK": "4/5"
+    "LINK": "5/6"
   },
   "posities": {
     "BTC": {
@@ -27,22 +27,6 @@
       "tp": 45821.86,
       "added": null,
       "sinds": "2027-01-02 00:00"
-    },
-    "LINK": {
-      "side": "short",
-      "entry": 7.103,
-      "stop": 7.45815,
-      "tp": 6.96094,
-      "added": null,
-      "sinds": "2027-01-02 00:00"
-    },
-    "SOL": {
-      "side": "short",
-      "entry": 57.42,
-      "stop": 60.291000000000004,
-      "tp": 56.2716,
-      "added": null,
-      "sinds": "2027-01-02 08:00"
     }
   },
   "beurs_posities": null,
