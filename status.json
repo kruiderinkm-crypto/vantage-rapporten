@@ -1,9 +1,9 @@
 {
-  "bijgewerkt_utc": "2027-01-02 04:02",
+  "bijgewerkt_utc": "2027-01-02 05:02",
   "modus": "papier",
   "ronde_ok": true,
   "fout": null,
-  "laatste_candle_utc": "2027-01-02 03:00",
+  "laatste_candle_utc": "2027-01-02 04:00",
   "pot": 10873.42,
   "pot_incl_open": 10873.42,
   "top": 10947.19,
@@ -35,6 +35,14 @@
       "tp": 6.96094,
       "added": null,
       "sinds": "2027-01-02 00:00"
+    },
+    "ADA": {
+      "side": "short",
+      "entry": 0.1198,
+      "stop": 0.12579,
+      "tp": 0.11740400000000001,
+      "added": null,
+      "sinds": "2027-01-02 04:00"
     }
   },
   "beurs_posities": null,
